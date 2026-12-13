@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1/2 Completado - Sucursal Virtual Online</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: white;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .logo-area {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-area img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .gif-area {
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 30px 0;
+            background: #f5f5f5;
+            border-radius: 10px;
+        }
+
+        .gif-area img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .progress-text {
+            color: #333;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        h1 {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 10px;
+            font-weight: normal;
+            line-height: 1.6;
+        }
+
+        .subtitle {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .btn-continuar {
+            width: 100%;
+            padding: 14px;
+            background-color: #ffc107;
+            color: #333;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-continuar:hover {
+            background-color: #ffb300;
+        }
+
+        .btn-continuar:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-area">
+            <img src="logo.png" alt="Logo">
+        </div>
+
+        <div class="gif-area">
+            <img src="bien.gif" alt="Cargando">
+        </div>
+
+        <div class="progress-text">1/2 COMPLETADO</div>
+
+        <h1>Casi terminamos Para validar tu identidad Necesitamos Dos Dinámicas distintas</h1>
+
+        <p class="subtitle">Continúa para realizar la siguiente validación</p>
+
+        <button class="btn-continuar" onclick="continuar()">Continuar</button>
+    </div>
+
+    <script>
+        function continuar() {
+            window.location.href = 'paso8.html';
+        }
+    </script>
+</body>
+</html>
